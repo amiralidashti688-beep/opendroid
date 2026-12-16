@@ -1,4 +1,4 @@
-<p align="center">
+l<p align="center">
   <img src="assets/backgroundremoved.png" alt="OpenDroid Logo" width="200px">
 </p>
 
